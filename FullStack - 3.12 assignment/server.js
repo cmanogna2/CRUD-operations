@@ -5,7 +5,7 @@ const cors = require("cors");
 const postRoutes = require("./routes/post.routes");
 
 const app = express();
-
+//demo change
 app.use(cors());
 app.use(express.json());
 
